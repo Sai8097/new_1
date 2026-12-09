@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Zenv Quantum Attendance ERP</title>
+  <link rel="stylesheet" href="main2.css">
+</head>
+<body>
+
+  <h1>Zenv Quantum - Attendance ERP</h1>
+
+  <nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#attendance">Attendance</a>
+    <a href="#leave">Leave Management</a>
+  </nav>
+
+  <section id="dashboard">
+    <h2>Attendance Dashboard</h2>
+
+    <div class="cards">
+      <div class="card">Present <h2 id="present">142</h2></div>
+      <div class="card">Absent <h2>8</h2></div>
+      <div class="card">Late <h2>12</h2></div>
+      <div class="card">On Leave <h2>5</h2></div>
+    </div>
+  </section>
+
+  <section id="attendance">
+    <h2>Employee Attendance</h2>
+
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Department</th>
+        <th>Status</th>
+      </tr>
+      <tr>
+        <td>Aarav Sharma</td>
+        <td>Engineering</td>
+        <td>Present</td>
+      </tr>
+      <tr>
+        <td>Priya Patel</td>
+        <td>Design</td>
+        <td>Late</td>
+      </tr>
+      <tr>
+        <td>Rohit Kumar</td>
+        <td>Engineering</td>
+        <td>Absent</td>
+      </tr>
+    </table>
+
+    <h2>Clock In / Out</h2>
+    <button onclick="clockIn()">Clock In</button>
+    <button onclick="clockOut()">Clock Out</button>
+    <p id="clockStatus">Not Clocked In</p>
+  </section>
+
+  <section id="leave">
+    <h2>Leave Management</h2>
+    <input type="text" id="name" placeholder="Employee Name">
+    <input type="date" id="date">
+    <button onclick="applyLeave()">Apply Leave</button>
+    <p id="leaveStatus"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
